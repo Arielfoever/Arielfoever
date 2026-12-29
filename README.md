@@ -8,7 +8,7 @@
 💬 See my ORCID record for names.
 > ⚡ A girl who is passionate about technologies, open-source, intelligence, convenience, etc.
 
-- Chinese / 21 y.o. / College Girl
+- Chinese / 22 y.o. / College Girl
 - zh-CN / en-US
 - Programmer / Developer / Coder / Engineer
 - Amateur radio operator with Callsign [BG5CQH](https://www.qrz.com/db/BG5CQH)
